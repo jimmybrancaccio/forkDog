@@ -6303,6 +6303,22 @@
         "special": "transcendent"
       },
       "story": "Your dog evolved! Changes: pattern: cosmic_dust \u2192 aurora"
+    },
+    {
+      "timestamp": "2026-12-05T00:20:22.800966",
+      "dna_hash": "a80308307d1b5853",
+      "generation": 2,
+      "mutation_count": 312,
+      "rarity_score": 66.66666666666666,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "divine",
+        "accessory": "wings",
+        "pattern": "cosmic_dust",
+        "background": "heaven",
+        "special": "transcendent"
+      },
+      "story": "\ud83d\udc3e **EVOLUTION ALERT!** \ud83d\udc3e\n\nYour pup **Biscuit** has been glowing softly all week, but this morning the shimmering **aurora** ribbons in his fur swirled away like morning mist, and now he's sparkling with **cosmic dust**! \u2728 Every time he wags his tail, tiny constellations pop out and twinkle around the room, and he's *very* proud of it.\n\n\ud83c\udf0c *Biscuit's new ability: Stardust Zoomies! Feed him a snack to unlock more!* \ud83e\uddb4"
     }
   ]
 }
