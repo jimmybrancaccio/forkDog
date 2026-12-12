@@ -6415,6 +6415,22 @@
         "special": "transcendent"
       },
       "story": "Your dog evolved! Changes: pattern: aurora \u2192 cosmic_dust"
+    },
+    {
+      "timestamp": "2026-12-12T00:23:17.758032",
+      "dna_hash": "35f3b1cebea99728",
+      "generation": 2,
+      "mutation_count": 319,
+      "rarity_score": 66.66666666666666,
+      "traits": {
+        "body_color": "green",
+        "face_expression": "divine",
+        "accessory": "wings",
+        "pattern": "cosmic_dust",
+        "background": "heaven",
+        "special": "transcendent"
+      },
+      "story": "Your dog evolved! Changes: body_color: crystal \u2192 green"
     }
   ]
 }
