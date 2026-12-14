@@ -6447,6 +6447,22 @@
         "special": "transcendent"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-14T00:25:33.909668",
+      "dna_hash": "35f3b1cebea99728",
+      "generation": 2,
+      "mutation_count": 319,
+      "rarity_score": 66.66666666666666,
+      "traits": {
+        "body_color": "green",
+        "face_expression": "divine",
+        "accessory": "wings",
+        "pattern": "cosmic_dust",
+        "background": "heaven",
+        "special": "transcendent"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
