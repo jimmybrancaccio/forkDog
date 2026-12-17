@@ -2,7 +2,7 @@
   "generation": 2,
   "parent_id": "f6b7a3bb6f32f09f",
   "dna_hash": "35f3b1cebea99728",
-  "mutation_count": 320,
+  "mutation_count": 321,
   "birth_timestamp": 719627,
   "traits": {
     "body_color": {
@@ -22,7 +22,7 @@
     },
     "pattern": {
       "value": "cosmic_dust",
-      "rarity": "rare",
+      "rarity": "legendary",
       "gene_sequence": "f30a0645"
     },
     "background": {
@@ -36,5 +36,5 @@
       "gene_sequence": "954084d7"
     }
   },
-  "rarity_score": 75.0
+  "rarity_score": 83.33333333333334
 }
