@@ -6511,6 +6511,22 @@
         "special": "transcendent"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-18T00:18:21.607797",
+      "dna_hash": "df5a21e53544902a",
+      "generation": 2,
+      "mutation_count": 322,
+      "rarity_score": 83.33333333333334,
+      "traits": {
+        "body_color": "green",
+        "face_expression": "divine",
+        "accessory": "wings",
+        "pattern": "cosmic_dust",
+        "background": "heaven",
+        "special": "mythical"
+      },
+      "story": "Your dog evolved! Changes: special: transcendent \u2192 mythical"
     }
   ]
 }
