@@ -1,8 +1,8 @@
 {
-  "dna_hash": "102b7de36c9eb56f",
+  "dna_hash": "4ad75880234cf312",
   "generation": 2,
   "age_days": 0,
-  "mutation_count": 325,
+  "mutation_count": 326,
   "rarity_score": 83.33333333333334,
   "parent_id": "f6b7a3bb6f32f09f",
   "traits": {
@@ -15,7 +15,7 @@
       "rarity": "legendary"
     },
     "accessory": {
-      "value": "halo",
+      "value": "wings",
       "rarity": "rare"
     },
     "pattern": {
@@ -31,5 +31,5 @@
       "rarity": "legendary"
     }
   },
-  "last_updated": "2026-12-22T00:18:31.085457"
+  "last_updated": "2026-12-23T00:18:12.590588"
 }
