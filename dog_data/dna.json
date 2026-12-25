@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "f6b7a3bb6f32f09f",
-  "dna_hash": "567a79498ee9fa25",
-  "mutation_count": 327,
+  "dna_hash": "e38aec18158261d3",
+  "mutation_count": 328,
   "birth_timestamp": 719627,
   "traits": {
     "body_color": {
@@ -16,9 +16,9 @@
       "gene_sequence": "5ec4987e"
     },
     "accessory": {
-      "value": "wings",
+      "value": "halo",
       "rarity": "rare",
-      "gene_sequence": "b6b9711d"
+      "gene_sequence": "8e822e38"
     },
     "pattern": {
       "value": "cosmic_dust",
